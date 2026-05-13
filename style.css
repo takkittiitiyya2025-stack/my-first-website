@@ -1,0 +1,492 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Comic Sans MS', cursive, sans-serif;
+  background-color: #f0f8ff;
+}
+
+/* ── Hero Banner ── */
+.hero-banner {
+  width: 100%;
+  height: 100vh;
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+
+.hero-banner::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.35);
+}
+
+/* ── Navbar ── */
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 18px 40px;
+  position: relative;
+  z-index: 10;
+}
+
+.logo {
+  color: white;
+  font-size: 32px;
+  font-family: Arial;
+  letter-spacing: 2px;
+}
+
+.menu ul {
+  display: flex;
+  gap: 36px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  float: none;
+}
+
+.menu ul li {
+  margin: 0;
+}
+
+.menu ul li a {
+  text-decoration: none;
+  color: white;
+  font-family: Arial;
+  font-weight: bold;
+  font-size: 14px;
+  letter-spacing: 1px;
+  transition: color 0.3s ease;
+}
+
+.menu ul li a:hover {
+  color: orange;
+}
+
+/* ── Hero Text Overlay ── */
+.hero-text {
+  position: absolute;
+  z-index: 10;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  width: 80%;
+}
+
+.hero-text h1 {
+  font-size: 48px;
+  color: #ffffff;
+  font-weight: bold;
+  margin-bottom: 16px;
+  text-shadow: 2px 2px 8px rgba(0,0,0,0.5);
+}
+
+.hero-text p {
+  font-size: 22px;
+  color: #38cdfa;
+  line-height: 1.6;
+  text-shadow: 1px 1px 4px rgba(0,0,0,0.5);
+}
+
+.hero-text .cn {
+  margin-top: 24px;
+  margin-left: 0;
+}
+
+/* ── Explore button ── */
+.cn {
+  display: inline-block;
+  padding: 12px 28px;
+  background: orange;
+  border: none;
+  font-size: 18px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: .3s ease;
+  font-family: 'Comic Sans MS', cursive, sans-serif;
+  color: black;
+}
+
+.cn:hover {
+  background-color: rgb(238, 145, 213);
+}
+
+/* ── Login Form (index only) ── */
+.hero-body {
+  position: absolute;
+  z-index: 10;
+  bottom: 60px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 60px;
+  align-items: flex-end;
+  width: 90%;
+  max-width: 1100px;
+}
+
+.hero-intro {
+  flex: 1;
+  color: white;
+}
+
+.hero-intro h1 {
+  font-family: 'Times New Roman';
+  font-size: 50px;
+  letter-spacing: 2px;
+  margin-bottom: 16px;
+  text-shadow: 2px 2px 8px rgba(0,0,0,0.5);
+}
+
+.hero-intro p {
+  font-family: Arial;
+  font-size: 16px;
+  line-height: 1.8;
+  letter-spacing: 1px;
+  margin-bottom: 20px;
+  text-shadow: 1px 1px 4px rgba(0,0,0,0.4);
+}
+
+.form {
+  width: 280px;
+  flex-shrink: 0;
+  background: linear-gradient(to top, pink 50%, pink 50%);
+  border-radius: 10px;
+  padding: 25px;
+}
+
+.form h2 {
+  font-family: sans-serif;
+  text-align: center;
+  color: rgb(242, 164, 242);
+  font-size: 22px;
+  background-color: white;
+  border-radius: 10px;
+  margin-bottom: 4px;
+  padding: 8px;
+}
+
+.form input,
+.form textarea {
+  width: 100%;
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid rgb(224, 118, 219);
+  color: white;
+  font-size: 15px;
+  letter-spacing: 1px;
+  margin-top: 24px;
+  font-family: sans-serif;
+  padding: 8px 0;
+}
+
+.form textarea {
+  height: 100px;
+  resize: vertical;
+}
+
+.form input:focus,
+.form textarea:focus {
+  outline: none;
+}
+
+::placeholder {
+  color: rgba(255,255,255,0.8);
+  font-family: Arial;
+}
+
+.btnn {
+  width: 100%;
+  height: 40px;
+  background: orange;
+  margin-top: 24px;
+  font-size: 18px;
+  border-radius: 10px;
+  cursor: pointer;
+  color: white;
+  border: none;
+  font-family: 'Comic Sans MS', cursive, sans-serif;
+}
+
+.btnn:hover {
+  background: white;
+  color: orange;
+}
+
+.form .link {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 15px;
+  padding-top: 16px;
+  text-align: center;
+  color: white;
+}
+
+.form .link a {
+  text-decoration: none;
+  color: orange;
+}
+
+/* ── Page sections ── */
+.section {
+  padding: 40px 40px;
+  background-color: #f0f8ff;
+}
+
+.section h2 {
+  font-size: 32px;
+  color: #0806b3;
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+.section p {
+  font-size: 16px;
+  line-height: 1.8;
+  color: #333;
+  font-family: Arial;
+  max-width: 800px;
+  margin: 0 auto 16px;
+}
+
+/* ── Intro text (stories page) ── */
+.intro-text-section {
+  padding: 40px 40px;
+  text-align: center;
+  background-color: #f0f8ff;
+}
+
+.intro-text-section h2 {
+  font-size: 40px;
+  color: #0806b3;
+  margin-bottom: 10px;
+}
+
+.intro-text-section p {
+  font-size: 20px;
+  line-height: 1.6;
+  color: #333;
+}
+
+/* ── Accordion image strip ── */
+.img-strip {
+  width: 100%;
+  height: 400px;
+  display: flex;
+  gap: 8px;
+  overflow: hidden;
+}
+
+.img-strip img {
+  flex: 1;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 8px;
+  transition: flex 0.5s ease;
+  min-width: 0;
+}
+
+.img-strip img:hover {
+  flex: 4;
+}
+
+/* ── Categories ── */
+.categories-section {
+  text-align: center;
+  padding: 40px;
+  background-color: #ffffff;
+}
+
+.categories-section h1,
+.categories-section h2 {
+  font-size: 28px;
+  color: #0806b3;
+  margin-bottom: 20px;
+}
+
+.categories-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.category-card {
+  background-color: #f0f4ff;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: center;
+  font-weight: bold;
+  color: #1861ff;
+  font-size: 16px;
+}
+
+/* ── Books grid ── */
+.featured-books-section {
+  padding: 40px;
+  background-color: #f0f8ff;
+}
+
+.books-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 20px;
+}
+
+.book-card {
+  background-color: #fff;
+  padding: 15px;
+  border: 1px solid #ddd;
+  text-align: center;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  height: 300px;
+}
+
+.book-card img {
+  width: 120px;
+  height: 160px;
+  border-radius: 5px;
+  object-fit: cover;
+}
+
+.book-card h4 {
+  font-size: 14px;
+  color: #1736eb;
+  margin: 8px 0;
+}
+
+.book-card button {
+  padding: 6px 14px;
+  background: #1861ff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-family: 'Comic Sans MS', cursive, sans-serif;
+}
+
+.book-card button:hover {
+  background: orange;
+}
+
+/* ── Story modal ── */
+.story-modal {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.8);
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.story-content {
+  background: white;
+  color: black;
+  padding: 30px;
+  border-radius: 10px;
+  max-width: 600px;
+  width: 90%;
+  text-align: center;
+  font-family: Arial;
+  line-height: 1.8;
+}
+
+.story-content button {
+  margin-top: 20px;
+  padding: 8px 20px;
+  background: #1861ff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* ── Riddle cards ── */
+.riddle-card {
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 20px;
+  margin: 15px 0;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.riddle-card h3 {
+  color: #1861ff;
+  margin-bottom: 10px;
+}
+
+.riddle-card p {
+  color: #333;
+  font-family: Arial;
+}
+
+/* ── Footer ── */
+footer {
+  background-color: #1861ff;
+  color: white;
+  padding: 40px;
+  font-family: Arial, sans-serif;
+}
+
+.footer-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  max-width: 1200px;
+  margin: auto;
+  gap: 20px;
+}
+
+.footer-column {
+  flex: 1 1 220px;
+}
+
+footer h3 {
+  margin-bottom: 14px;
+  font-size: 18px;
+}
+
+footer p,
+footer li {
+  line-height: 1.8;
+  font-size: 14px;
+}
+
+footer ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+footer a {
+  color: white;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+footer a:hover {
+  color: #ffcc00;
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 30px;
+  border-top: 1px solid rgba(255, 255, 255, 0.3);
+  padding-top: 20px;
+  font-size: 13px;
+}

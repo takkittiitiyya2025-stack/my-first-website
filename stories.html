@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Stories – ANNAA</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="story-modal"></div>
+
+  <!-- Hero Banner -->
+  <div class="hero-banner" style="background-image: url('https://plus.unsplash.com/premium_photo-1723744984625-c5e998d7c37c?q=80&w=2070&auto=format&fit=crop');">
+    <nav class="navbar">
+      <h2 class="logo">ANNAA</h2>
+      <div class="menu">
+        <ul>
+          <li><a href="index.html">HOME</a></li>
+          <li><a href="stories.html">STORY</a></li>
+          <li><a href="riddles.html">RIDDLE</a></li>
+          <li><a href="about.html">ABOUT</a></li>
+          <li><a href="contact.html">CONTACT</a></li>
+        </ul>
+      </div>
+    </nav>
+    <div class="hero-text">
+      <h1>The more that you read, the more things you'll know.</h1>
+      <p>The more that you learn, the more places you'll go.</p>
+    </div>
+  </div>
+
+  <!-- Intro -->
+  <div class="intro-text-section">
+    <h2>Discover the World of Enchantment</h2>
+    <p>Delve into a variety of stories that captivate your imagination. From timeless classics to adventurous tales, there's something for everyone.</p>
+  </div>
+
+  <!-- Accordion image strip -->
+  <div class="img-strip">
+    <img src="https://lumiere-a.akamaihd.net/v1/images/p_snowwhiteandthesevendwarfs_19871_806c8934.jpeg" alt="snow white"/>
+    <img src="https://cdn.shopify.com/s/files/1/0310/7487/7577/products/DisneyClassics-Cinderella-Rounded_f5158a34-833e-484b-9394-0089dac4e619.webp?v=1673448090" alt="cinderella"/>
+    <img src="https://lumiere-a.akamaihd.net/v1/images/p_sleepingbeauty_20525_0cc9243a.jpeg?region=0%2C0%2C540%2C810" alt="sleeping beauty"/>
+    <img src="https://lumiere-a.akamaihd.net/v1/images/p_beautyandthebeast1991_20488_592ec4b5.jpeg?region=0%2C0%2C540%2C810" alt="beauty and the beast"/>
+    <img src="https://bestchildrenstories.com/wp-content/uploads/2023/07/The-red-shoes-story-By-Hans-Christian-Andersen.png" alt="the red shoes"/>
+    <img src="https://m.media-amazon.com/images/M/MV5BMzg0MWUzMjctYjVlOS00NzVjLWIwZDMtNzg1YzNkYzdjNTMwXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" alt="puss in boots"/>
+    <img src="https://www.childrensbooks.my/37-thickbox_default/ugly-duckling-9781445492780.jpg" alt="ugly duckling"/>
+    <img src="https://i.ebayimg.com/images/g/vRcAAOSw1T1e1mR3/s-l1200.jpg" alt="jack and the beanstalk"/>
+    <img src="https://lumiere-a.akamaihd.net/v1/images/p_thelittlemermaid_6a6ef760.jpeg" alt="the little mermaid"/>
+  </div>
+
+  <!-- Categories -->
+  <div class="categories-section">
+    <h1>Explore Categories</h1>
+    <div class="categories-grid">
+      <div class="category-card">Adventure</div>
+      <div class="category-card">Animals</div>
+      <div class="category-card">Funny</div>
+      <div class="category-card">Mystery</div>
+      <div class="category-card">Magic</div>
+      <div class="category-card">Fantasy</div>
+    </div>
+  </div>
+
+  <!-- Books -->
+  <div class="featured-books-section">
+    <div class="books-grid">
+      <div class="book-card">
+        <img src="https://lumiere-a.akamaihd.net/v1/images/p_snowwhiteandthesevendwarfs_19871_806c8934.jpeg" alt="snow white">
+        <h4>Snow White</h4>
+        <button onclick="openStory('Snow White is a kind princess who escapes a wicked queen and befriends seven dwarfs.')">Read Now</button>
+      </div>
+      <div class="book-card">
+        <img src="https://cdn.shopify.com/s/files/1/0310/7487/7577/products/DisneyClassics-Cinderella-Rounded_f5158a34-833e-484b-9394-0089dac4e619.webp?v=1673448090" alt="cinderella">
+        <h4>Cinderella</h4>
+        <button onclick="openStory('Cinderella is a kind girl who goes to the royal ball with the help of her fairy godmother.')">Read Now</button>
+      </div>
+      <div class="book-card">
+        <img src="https://m.media-amazon.com/images/I/81wWileWvbL._AC_UF1000,1000_QL80_.jpg" alt="the ugly duckling">
+        <h4>The Ugly Duckling</h4>
+        <button onclick="openStory('A young bird mocked for being ugly grows into a beautiful swan.')">Read Now</button>
+      </div>
+      <div class="book-card">
+        <img src="https://m.media-amazon.com/images/M/MV5BMzg0MWUzMjctYjVlOS00NzVjLWIwZDMtNzg1YzNkYzdjNTMwXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" alt="puss in boots">
+        <h4>Puss in Boots</h4>
+        <button onclick="openStory('A clever cat helps his poor master gain wealth and win a princess.')">Read Now</button>
+      </div>
+      <div class="book-card">
+        <img src="https://lumiere-a.akamaihd.net/v1/images/p_sleepingbeauty_20525_0cc9243a.jpeg?region=0%2C0%2C540%2C810" alt="sleeping beauty">
+        <h4>Sleeping Beauty</h4>
+        <button onclick="openStory('A princess is cursed to sleep for a hundred years until a prince breaks the spell.')">Read Now</button>
+      </div>
+      <div class="book-card">
+        <img src="https://lumiere-a.akamaihd.net/v1/images/p_beautyandthebeast1991_20488_592ec4b5.jpeg?region=0%2C0%2C540%2C810" alt="Beauty and the beast">
+        <h4>Beauty and the Beast</h4>
+        <button onclick="openStory('A kind girl falls in love with a cursed prince and breaks his spell.')">Read Now</button>
+      </div>
+      <div class="book-card">
+        <img src="https://i.ebayimg.com/images/g/vRcAAOSw1T1e1mR3/s-l1200.jpg" alt="Jack and the beanstalk">
+        <h4>Jack and the Beanstalk</h4>
+        <button onclick="openStory('Jack trades his cow for magic beans that grow into a giant beanstalk leading to a giant\'s castle.')">Read Now</button>
+      </div>
+      <div class="book-card">
+        <img src="https://static.wikia.nocookie.net/literature/images/6/6e/Golden-goose-ladybird-book-1981.png/revision/latest?cb=20180114122636" alt="The golden goose">
+        <h4>The Golden Goose</h4>
+        <button onclick="openStory('A kind boy receives a magical goose that causes everyone who touches it to stick together.')">Read Now</button>
+      </div>
+      <div class="book-card">
+        <img src="https://miro.medium.com/v2/resize:fit:638/1*ycOA7L6rG3P1gBhEKYUGVg.jpeg" alt="The frog prince">
+        <h4>The Frog Prince</h4>
+        <button onclick="openStory('A princess befriends a frog who turns out to be a cursed prince.')">Read Now</button>
+      </div>
+      <div class="book-card">
+        <img src="https://m.media-amazon.com/images/I/81if2y8X2bL._AC_UF1000,1000_QL80_.jpg" alt="hansel and gretel">
+        <h4>Hansel and Gretel</h4>
+        <button onclick="openStory('Two children lost in the forest discover a candy house owned by a wicked witch.')">Read Now</button>
+      </div>
+      <div class="book-card">
+        <img src="https://lumiere-a.akamaihd.net/v1/images/p_thelittlemermaid_6a6ef760.jpeg" alt="The little mermaid">
+        <h4>The Little Mermaid</h4>
+        <button onclick="openStory('A young mermaid gives up her voice to live in the human world and find true love.')">Read Now</button>
+      </div>
+      <div class="book-card">
+        <img src="https://m.media-amazon.com/images/I/811Cm0d0Q-L.jpg" alt="The princess and the pea">
+        <h4>The Princess and the Pea</h4>
+        <button onclick="openStory('A prince tests if a girl is a real princess by placing a pea under twenty mattresses.')">Read Now</button>
+      </div>
+      <div class="book-card">
+        <img src="https://upload.wikimedia.org/wikipedia/en/3/33/The_Snow_Queen_Movie_Poster.jpg" alt="The snow queen">
+        <h4>The Snow Queen</h4>
+        <button onclick="openStory('A brave girl journeys through ice and snow to rescue her best friend from the Snow Queen.')">Read Now</button>
+      </div>
+      <div class="book-card">
+        <img src="https://i.ytimg.com/vi/z9mQoJU-6I0/maxresdefault.jpg" alt="The emperor's new clothes">
+        <h4>The Emperor's New Clothes</h4>
+        <button onclick="openStory('Two swindlers trick an emperor into believing they made him invisible clothes only smart people can see.')">Read Now</button>
+      </div>
+      <div class="book-card">
+        <img src="https://bestchildrenstories.com/wp-content/uploads/2023/07/The-red-shoes-story-By-Hans-Christian-Andersen.png" alt="The red shoes">
+        <h4>The Red Shoes</h4>
+        <button onclick="openStory('A girl gets a pair of magical red shoes she cannot stop dancing in, no matter how tired she gets.')">Read Now</button>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <div class="footer-container">
+      <div class="footer-column">
+        <h3>About Us</h3>
+        <p>Welcome to ANNAA, your one-stop shop for stories, riddles, and learning resources for young minds! We believe in the power of imagination and creativity.</p>
+      </div>
+      <div class="footer-column">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-column">
+        <h3>Contact Us</h3>
+        <p>Email: <a href="mailto:annaabookstore@gmail.com">annaabookstore@gmail.com</a></p>
+        <p>Follow us on social media for updates and new stories!</p>
+      </div>
+    </div>
+    <div class="footer-bottom">&copy; 2026 ANNAA. All rights reserved.</div>
+  </footer>
+
+  <script>
+    function openStory(storyContent) {
+      const modal = document.querySelector('.story-modal');
+      modal.innerHTML = `<div class="story-content"><p>${storyContent}</p><button onclick="closeStory()">Close</button></div>`;
+      modal.style.display = 'flex';
+    }
+    function closeStory() {
+      document.querySelector('.story-modal').style.display = 'none';
+    }
+  </script>
+
+</body>
+</html>
