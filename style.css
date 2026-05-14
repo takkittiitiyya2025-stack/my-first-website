@@ -121,6 +121,15 @@ body {
   background-color: rgb(238, 145, 213);
 }
 
+.cn.secondary {
+  background: #4CAF50;
+  margin-left: 10px;
+}
+
+.cn.secondary:hover {
+  background-color: #45a049;
+}
+
 /* ── Login Form (index only) ── */
 .hero-body {
   position: absolute;

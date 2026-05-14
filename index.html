@@ -5,6 +5,26 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Home – ANNAA</title>
   <link rel="stylesheet" href="style.css">
+  <script>
+    function handleLogin() {
+      const email = document.querySelector('input[type="email"]').value;
+      const password = document.querySelector('input[type="password"]').value;
+      
+      if (email && password) {
+        alert('Login functionality coming soon! For now, enjoy exploring our stories and riddles.');
+      } else {
+        alert('Please enter both email and password.');
+      }
+    }
+    
+    // Add event listener when page loads
+    document.addEventListener('DOMContentLoaded', function() {
+      const loginBtn = document.querySelector('.btnn');
+      if (loginBtn) {
+        loginBtn.addEventListener('click', handleLogin);
+      }
+    });
+  </script>
 </head>
 <body>
 
@@ -28,6 +48,7 @@
         <h1>Welcome to ANNAA<br>Stories & Riddles</h1>
         <p>Explore playful stories, clever riddles, and easy learning resources made for young readers and curious minds.</p>
         <button class="cn" onclick="window.location.href='stories.html'">Explore Stories</button>
+        <button class="cn secondary" onclick="window.location.href='riddles.html'">Try Riddles</button>
       </div>
       <div class="form">
         <h2>Login Here</h2>
